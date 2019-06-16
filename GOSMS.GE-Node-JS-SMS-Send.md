@@ -1,5 +1,3 @@
-# GOSMS.GE Node JS SMS Send
-
 Node JS client module to send SMS messages using GOSMS.GE SMS Gateway.
 
 To use this library, you must have a valid account on https://gosms.ge.
